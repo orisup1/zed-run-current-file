@@ -1,0 +1,6 @@
+target/
+*.wasm
+.DS_Store
+
+# Maintainer-only release tooling — not published to the extension registry.
+publish.sh

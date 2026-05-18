@@ -1,0 +1,9 @@
+id = "run-current-file"
+name = "Run Current File"
+version = "0.0.1"
+schema_version = 1
+authors = ["Ori Supino <ori@supino.org>"]
+description = "Adds a 'Run current file' task scoped to supported languages. Bind it to a key via your keymap to get a global run-file shortcut."
+repository = "https://github.com/orisup1/zed-run-current-file"
+
+languages = ["languages/Python"]

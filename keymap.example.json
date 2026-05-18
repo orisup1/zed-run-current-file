@@ -1,0 +1,11 @@
+// Drop into ~/.config/zed/keymap.json (merge with existing array).
+// Triggers the extension-provided task when an editor is focused.
+[
+  {
+    "context": "Editor",
+    "bindings": {
+      "f5": ["task::Spawn", { "task_name": "Run current file" }],
+      "shift-f5": ["task::Rerun", {}]
+    }
+  }
+]
